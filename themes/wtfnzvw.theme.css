@@ -1,17 +1,39 @@
 /**
  * @name wtfnzvw
- * @description Minimal, self-contained BetterDiscord theme starter.
+ * @description Purple moon and star field BetterDiscord theme.
  * @author wtfnzvw
- * @version 1.0.0
+ * @version 1.1.0
  */
 
-/* Starter theme: Discord's default appearance, with a subtle accent. */
+/* Replace USERNAME after creating the GitHub repository. */
 :root {
-  --wtfnzvw-accent: #5865f2;
+  --wtfnzvw-moon: url("https://raw.githubusercontent.com/USERNAME/wtfnzvw/main/assets/moon.jpg");
+  --wtfnzvw-stars: url("https://raw.githubusercontent.com/USERNAME/wtfnzvw/main/assets/stars.jpg");
 }
 
-/* Accent selected controls while retaining Discord's native layout. */
-button[aria-checked="true"],
-[role="switch"][aria-checked="true"] {
-  --background-modifier-accent: var(--wtfnzvw-accent);
+/* Purple star field across Discord with the moon as a soft backdrop. */
+body,
+#app-mount {
+  background-image: var(--wtfnzvw-stars) !important;
+  background-size: cover !important;
+  background-position: center !important;
+  background-attachment: fixed !important;
+}
+
+#app-mount::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image: var(--wtfnzvw-moon);
+  background-repeat: no-repeat;
+  background-position: right center;
+  background-size: auto 100%;
+  opacity: 0.32;
+}
+
+#app-mount > *,
+#app-mount::before {
+  isolation: isolate;
 }
