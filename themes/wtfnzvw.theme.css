@@ -1,0 +1,17 @@
+/**
+ * @name wtfnzvw
+ * @description Minimal, self-contained BetterDiscord theme starter.
+ * @author wtfnzvw
+ * @version 1.0.0
+ */
+
+/* Starter theme: Discord's default appearance, with a subtle accent. */
+:root {
+  --wtfnzvw-accent: #5865f2;
+}
+
+/* Accent selected controls while retaining Discord's native layout. */
+button[aria-checked="true"],
+[role="switch"][aria-checked="true"] {
+  --background-modifier-accent: var(--wtfnzvw-accent);
+}
