@@ -1,41 +1,12 @@
 /**
- * @name wtfnzvw
- * @description Purple moon and star field BetterDiscord theme.
+ * @name wtfnzvw for Neutron
+ * @description Uses the supplied moon and star images with the Neutron theme.
  * @author wtfnzvw
- * @version 1.1.0
+ * @version 2.0.0
  */
 
-/* Hosted images from the public wtfnzvw GitHub repository. */
+/* Neutron reads these variables for its home icon and app background. */
 :root {
-  --wtfnzvw-moon: url("https://raw.githubusercontent.com/wtfnzvw/wtfnzvw/main/assets/moon.jpg");
-  --wtfnzvw-stars: url("https://raw.githubusercontent.com/wtfnzvw/wtfnzvw/main/assets/stars.jpg");
+  --homeImage: url("https://raw.githubusercontent.com/wtfnzvw/wtfnzvw/main/assets/moon.jpg") !important;
+  --backgroundImage: url("https://raw.githubusercontent.com/wtfnzvw/wtfnzvw/main/assets/stars.jpg") !important;
 }
-
-/* Purple star field across Discord with the moon as a soft backdrop. */
-body,
-#app-mount {
-  background-image: var(--wtfnzvw-stars) !important;
-  background-size: cover !important;
-  background-position: center !important;
-  background-attachment: fixed !important;
-}
-
-#app-mount::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  z-index: 0;
-  pointer-events: none;
-  background-image: var(--wtfnzvw-moon);
-  background-repeat: no-repeat;
-  background-position: right center;
-  background-size: auto 100%;
-  opacity: 0.32;
-}
-
-#app-mount > *,
-#app-mount::before {
-  isolation: isolate;
-}
-
-

@@ -1,32 +1,15 @@
-# wtfnzvw
+# wtfnzvw for Neutron
 
-A BetterDiscord theme starter using the two supplied purple space images: a star field background and a moon overlay.
+A small companion theme for [Neutron](https://betterdiscord.app/themes/Neutron). It points Neutron's home icon to the supplied purple moon and its background to the supplied purple star field. Neutron stays responsible for Discord's colors, layout, and effects.
 
-## Install a theme
+## Install
 
-1. In Discord, open **User Settings → BetterDiscord → Themes**.
-2. Select **Open Themes Folder**.
-3. Copy `themes/wtfnzvw.theme.css` into that folder.
-4. Return to Discord and select **Load missing Themes** if needed, then enable `wtfnzvw`.
+1. Install and enable **Neutron** in BetterDiscord.
+2. Copy `themes/wtfnzvw.theme.css` into the BetterDiscord Themes folder using **User Settings → BetterDiscord → Themes → Open Themes Folder**.
+3. In Discord, select **Load missing Themes** if needed, then enable **wtfnzvw for Neutron** alongside Neutron.
+4. If BetterDiscord blocks `raw.githubusercontent.com`, allow it, fully quit Discord from the tray or Task Manager, and restart Discord.
 
-## Make the images load in Discord
+The companion only overrides Neutron's `--homeImage` and `--backgroundImage` variables. The image files are hosted in this public repository:
 
-The theme references the images from this repository using GitHub's raw file host. Create a public GitHub repository named `wtfnzvw` under your account, then replace `USERNAME` in the two image URLs at the top of the theme file with your GitHub username. Push this repository to GitHub. Discord can then fetch the images from GitHub instead of the blocked `ivgg.me` host.
-
-The image links will have this form:
-
-- `https://raw.githubusercontent.com/USERNAME/wtfnzvw/main/assets/moon.jpg`
-- `https://raw.githubusercontent.com/USERNAME/wtfnzvw/main/assets/stars.jpg`
-
-If BetterDiscord still blocks `raw.githubusercontent.com`, allow that domain in its blocked resources notice, fully quit Discord from the tray or Task Manager, and restart Discord.
-
-## Publish on GitHub
-
-Create a public repository named `wtfnzvw` without adding a README or other files. From this folder, run:
-
-```powershell
-git remote add origin https://github.com/YOUR-GITHUB-USERNAME/wtfnzvw.git
-git push -u origin main
-```
-
-Use your GitHub username in place of `YOUR-GITHUB-USERNAME`. The starter theme and images are in `themes/` and `assets/`.
+- [Moon image](https://raw.githubusercontent.com/wtfnzvw/wtfnzvw/main/assets/moon.jpg)
+- [Star field image](https://raw.githubusercontent.com/wtfnzvw/wtfnzvw/main/assets/stars.jpg)
